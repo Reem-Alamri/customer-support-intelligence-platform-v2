@@ -1,0 +1,12 @@
+{
+  "dataset_records": 8469,
+  "produced_events": 8469,
+  "valid_events": 8469,
+  "invalid_events": 0,
+  "bronze_records": 8469,
+  "silver_records_after_merge": 8470,
+  "gold_documents": 2771,
+  "rag_chunks": 4829,
+  "quality_gate_passed": true,
+  "openlineage_events": 10
+}

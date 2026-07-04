@@ -1,0 +1,88 @@
+{
+  "framework": "great_expectations",
+  "quality_gate_passed": true,
+  "total_expectations": 9,
+  "passed_expectations": 9,
+  "failed_expectations": 0,
+  "silver_records": 8470,
+  "gold_records": 2771,
+  "results": [
+    {
+      "expectation": "ExpectColumnValuesToNotBeNull(ticket_id)",
+      "passed": true,
+      "details": {
+        "null_count": 0
+      }
+    },
+    {
+      "expectation": "ExpectColumnValuesToBeUnique(ticket_id)",
+      "passed": true,
+      "details": {
+        "duplicate_count": 0
+      }
+    },
+    {
+      "expectation": "ExpectColumnValuesToNotBeNull(ticket_subject)",
+      "passed": true,
+      "details": {
+        "null_count": 0
+      }
+    },
+    {
+      "expectation": "ExpectColumnValuesToNotBeNull(ticket_description)",
+      "passed": true,
+      "details": {
+        "null_count": 0
+      }
+    },
+    {
+      "expectation": "ExpectColumnValuesToBeInSet(priority_standardized)",
+      "passed": true,
+      "details": {
+        "allowed_values": [
+          "low",
+          "medium",
+          "high",
+          "critical",
+          "unknown"
+        ],
+        "invalid_count": 0
+      }
+    },
+    {
+      "expectation": "ExpectColumnValuesToBeInSet(channel_standardized)",
+      "passed": true,
+      "details": {
+        "allowed_values": [
+          "email",
+          "chat",
+          "phone",
+          "social_media",
+          "other"
+        ],
+        "invalid_count": 0
+      }
+    },
+    {
+      "expectation": "ExpectColumnValuesToNotBeNull(knowledge_document)",
+      "passed": true,
+      "details": {
+        "null_count": 0
+      }
+    },
+    {
+      "expectation": "GoldLayerExcludesPIIColumns",
+      "passed": true,
+      "details": {
+        "found_pii_columns": []
+      }
+    },
+    {
+      "expectation": "GoldLayerHasRecords",
+      "passed": true,
+      "details": {
+        "gold_records": 2771
+      }
+    }
+  ]
+}

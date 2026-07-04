@@ -1,0 +1,15 @@
+{
+  "suite_name": "customer_support_quality_suite",
+  "framework": "great_expectations",
+  "expectations": [
+    "ExpectColumnValuesToNotBeNull(ticket_id)",
+    "ExpectColumnValuesToBeUnique(ticket_id)",
+    "ExpectColumnValuesToNotBeNull(ticket_subject)",
+    "ExpectColumnValuesToNotBeNull(ticket_description)",
+    "ExpectColumnValuesToBeInSet(priority_standardized)",
+    "ExpectColumnValuesToBeInSet(channel_standardized)",
+    "ExpectColumnValuesToNotBeNull(knowledge_document)",
+    "GoldLayerExcludesPIIColumns",
+    "GoldLayerHasRecords"
+  ]
+}

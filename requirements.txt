@@ -1,0 +1,14 @@
+pandas
+numpy
+pyarrow
+pydantic
+loguru
+kagglehub
+deltalake
+rank-bm25
+scikit-learn
+sentence-transformers
+confluent-kafka
+apache-airflow==2.10.5
+great_expectations
+openlineage-python
